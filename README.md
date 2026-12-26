@@ -15,7 +15,7 @@ A small, consistent format for Home Assistant `custom:apexcharts-card` power/ene
 
 - Home Assistant (Lovelace dashboard)
 - [`apexcharts-card`](https://github.com/RomRider/apexcharts-card) (Home Assistant Marketplace → Frontend)
-- [`card-mod`](https://github.com/thomasloven/lovelace-card-mod) (Home Assistant Marketplace → Frontend) — required for the corner icon styling
+- [`card-mod`](https://github.com/thomasloven/lovelace-card-mod) (Home Assistant Marketplace → Frontend) - required for the corner icon styling
   - After installing, hard refresh the browser (Ctrl+F5) / clear cache.
 
 ## Example (Power)
@@ -203,9 +203,9 @@ card_mod:
 The corner icon is rendered via a `ha-card::after` pseudo-element.
 
 Key properties:
-- `content: "⚡";` — the symbol to display
-- `opacity: 0.6;` — fade into the background (lower = more subtle)
-- `color`/`text-shadow` — recolor to match the theme
+- `content: "⚡";` - the symbol to display
+- `opacity: 0.6;` - fade into the background (lower = more subtle)
+- `color`/`text-shadow` - recolor to match the theme
   - For **emoji** (like ⚡), `color` may not apply; use:
     - `color: transparent;`
     - `text-shadow: 0 0 0 var(--accent-color);`
